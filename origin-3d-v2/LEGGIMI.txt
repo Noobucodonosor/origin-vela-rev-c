@@ -1,0 +1,41 @@
+﻿ORIGIN VELA — studio 02, revisione C (2 dicembre 2026)
+Sostituisce le note della revisione A del 28 settembre 2026.
+
+DA APRIRE
+ORIGIN-VELA-distinta-C.html: distinta rev. C, decisioni, rilievi aperti.
+ORIGIN-VELA-audit-C.xlsx: requisiti, rilievi, calcoli (interferenze, volumi,
+masse, galleggiamento, energia, driver, ridisegno).
+sagome/: DXF in mm di Vela, Scafo e Nodo ridisegnati (stazioni del guscio ogni 20 mm,
+esterno e interno a −12 mm; battuta o guarnizione, ordinate, frontale, griglia,
+piastra con G01, pannello, alette). Un livello per parte.
+figure/: sezioni con interferenze, galleggiamento, cassa chiusa, ridisegno.
+Il visualizzatore 3D e i file glTF/OBJ restano quelli della revisione A.
+
+COSA CAMBIA RISPETTO AI MODELLI 3D
+Nei glTF, Scafo e Nodo sono il Vela deformato (Scafo 1,8 · 0,8 · 1,5;
+Nodo 0,53 · 0,53 · 0,6). Le pareti risultano da 6 a 22 mm e i fori ellittici.
+NON ricavare quote di Scafo e Nodo dai glTF: usare i DXF di sagome/.
+Nei modelli battuta e ordinate entrano fino a 13,6 mm nel guscio. Nella rev. C
+sono ricavate dall'offset interno del guscio, con gioco colla di 0,3 mm,
+su tutte e tre le casse. Il Vela ha anche una paratia stagna a z −20 mm
+(camera acustica davanti, batteria ed elettronica dietro).
+Nel render G01 è sospesa dietro le alette: va montata sulla piastra posteriore.
+Sul Nodo piastra e G01 diventano un pezzo unico (piastra-attacco da 6 mm).
+La griglia resta a traversini come nel render (area chiusa ≈ 23 %, da misurare).
+Su Scafo e Nodo la cornice segue il contorno del frontale, non è tonda.
+
+COMPONENTI DECISI (schede ufficiali richieste, da confermare)
+Vela: coassiale 6,5" 4 Ω SB Acoustics SB16PFCR25-4-COAX con paratia stagna
+(foro Ø146, flangia Ø176, profondità 88,3 mm).
+Scafo: JL Audio M10W5 (Ø273, foro 225, profondità 151).
+Nodo: FaitalPRO 4FE32 4 Ω + tweeter al neodimio 20–25 mm.
+Pacchi 21700 da 4,5 Ah, ciascuno sotto 100 Wh. Bluetooth dual-mode.
+
+LIMITI
+Le quote della rev. C servono per le campionature. Non sono quote esecutive:
+fori e viti diventano definitivi solo con le schede ufficiali dei driver.
+Mesh e DXF non sono solidi CAD: non usarli direttamente per CAM, stampi o taglio
+senza una verifica. Non sono ancora verificati con prove: acustica, tenuta
+all'acqua, corrosione, dissipazione al sole, carichi del supporto.
+Il supporto multiplo resta un allestimento concettuale: non montare né
+sospendere persone o oggetti sulla base di questi file.

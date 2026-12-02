@@ -1,0 +1,590 @@
+{
+ "progetto": "ORIGIN VELA / studio 02",
+ "revisione": "Distinta C - 2 dicembre 2026",
+ "stato": "Componenti principali decisi; campionature e schede ufficiali in corso; non distinta acquisti approvata",
+ "configurazione": {
+  "vela": 2,
+  "scafo": 1,
+  "nodo": 4
+ },
+ "righe": [
+  {
+   "sezione": "meccanica",
+   "codice": "M01",
+   "parte": "Scocca curva",
+   "materiale_scelta": "Okumè laminato 12 mm, ciclo epossidico + finitura PU alifatica",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Da campionare",
+   "nota": "Tre dime. Scafo e Nodo ridisegnati con parete 12 mm costante (non più scala del render). Raggio interno minimo: Vela 58, Scafo 76, Nodo 27 mm (provino critico)."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M02",
+   "parte": "Battuta anteriore",
+   "materiale_scelta": "Multistrato marino",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 0,
+   "sistema_2_1_4": 3,
+   "stato": "Ridisegnata",
+   "nota": "Vela e Scafo: ricavata dall'offset interno del guscio con gioco colla 0,3 mm (nel render entrava fino a 13,6 mm nel guscio). Nodo: niente battuta, guarnizione sul bordo del guscio."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M03",
+   "parte": "Frontale removibile",
+   "materiale_scelta": "Multistrato marino",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Ridisegnato",
+   "nota": "Fori tondi dal driver: Vela da driver, Scafo Ø225, Nodo Ø92 + tweeter Ø46."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M04",
+   "parte": "Ordinate interne",
+   "materiale_scelta": "Multistrato marino",
+   "vela": 2,
+   "scafo": 2,
+   "nodo": 2,
+   "sistema_2_1_4": 14,
+   "stato": "Ridisegnate",
+   "nota": "Dall'offset interno con gioco colla, su tutte le casse (nel render entravano 8–13 mm nel guscio)."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M04-P",
+   "parte": "Paratia stagna (vano tecnico)",
+   "materiale_scelta": "Multistrato marino 12 mm + passacavo stagno Ø20",
+   "vela": 1,
+   "scafo": 0,
+   "nodo": 0,
+   "sistema_2_1_4": 2,
+   "stato": "Nuova",
+   "nota": "Vela: faccia anteriore a z −20 mm, camera acustica 9,6 L davanti (Qtc ≈ 0,65), batteria ed elettronica dietro; 0,5–0,6 kg."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M05",
+   "parte": "Guarnizioni fronte / retro",
+   "materiale_scelta": "EPDM a celle chiuse",
+   "vela": 2,
+   "scafo": 2,
+   "nodo": 2,
+   "sistema_2_1_4": 14,
+   "stato": "Da campionare",
+   "nota": "Con rientro e battuta; compressione 20–30 %; prove IPX6 + IPX7 + IP6X."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M06",
+   "parte": "Piastra posteriore",
+   "materiale_scelta": "Al 5754/5083 anodizzato",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 0,
+   "sistema_2_1_4": 3,
+   "stato": "Da campionare",
+   "nota": "Vela e Scafo 3 mm con G01 e alette disposte intorno."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M06-N",
+   "parte": "Piastra-attacco del Nodo",
+   "materiale_scelta": "Al 5083 anodizzato 6 mm, guide G01 ricavate",
+   "vela": 0,
+   "scafo": 0,
+   "nodo": 1,
+   "sistema_2_1_4": 4,
+   "stato": "Nuova",
+   "nota": "Sostituisce piastra, alette e G01 sul Nodo (retro largo 116 mm, G01 112)."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M07",
+   "parte": "Dissipatore / alette",
+   "materiale_scelta": "Al, integrate nella piastra",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 0,
+   "sistema_2_1_4": 3,
+   "stato": "Ridisegnate",
+   "nota": "Scafo: 20 alette, ~0,16 m². Nodo senza alette: riduzione termica della potenza."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M08",
+   "parte": "Griglia protettiva",
+   "materiale_scelta": "Cornice + traversini 2,5 × 3 mm a passo 10, Al anodizzato",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Decisa",
+   "nota": "Come nello studio. Vela: cornice tonda Ø194 su sede nel frontale. Scafo e Nodo: cornice sul contorno del frontale. Nodo solo Al. Area chiusa ≈ 23 %: perdita da misurare sui campioni."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M09",
+   "parte": "Pattini inferiori",
+   "materiale_scelta": "Al 6082 (fonte tecnica da sostituire all'annuncio eBay)",
+   "vela": 2,
+   "scafo": 2,
+   "nodo": 2,
+   "sistema_2_1_4": 14,
+   "stato": "Variazione",
+   "nota": "+2 sul Nodo per l'uso autonomo; variante Scafo da codificare M09-S."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M10",
+   "parte": "Appoggi elastomerici",
+   "materiale_scelta": "EPDM / elastomero",
+   "vela": 2,
+   "scafo": 2,
+   "nodo": 2,
+   "sistema_2_1_4": 14,
+   "stato": "Variazione",
+   "nota": "+2 sul Nodo."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M11",
+   "parte": "Maniglia curva",
+   "materiale_scelta": "Al lavorato",
+   "vela": 1,
+   "scafo": 0,
+   "nodo": 0,
+   "sistema_2_1_4": 2,
+   "stato": "Da dimensionare",
+   "nota": "Carico di progetto ≥ 4 × la massa del Vela (~35 kg)."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M11-N",
+   "parte": "Occhiello per cordino",
+   "materiale_scelta": "Inox A4 / Al",
+   "vela": 0,
+   "scafo": 0,
+   "nodo": 1,
+   "sistema_2_1_4": 4,
+   "stato": "Nuovo",
+   "nota": "Recupero del Nodo in acqua."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M12",
+   "parte": "Pannello comandi",
+   "materiale_scelta": "Inserto stagno",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 0,
+   "sistema_2_1_4": 3,
+   "stato": "Da progettare",
+   "nota": "135 × 48 mm."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M12-N",
+   "parte": "Pannello comandi ridotto",
+   "materiale_scelta": "Inserto stagno",
+   "vela": 0,
+   "scafo": 0,
+   "nodo": 1,
+   "sistema_2_1_4": 4,
+   "stato": "Nuovo",
+   "nota": "90 × 30 mm sopra l'attacco."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "M13",
+   "parte": "Membrana di equalizzazione",
+   "materiale_scelta": "ePTFE a vite, IP68",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Nuova",
+   "nota": "Una per volume stagno (Vela: anche il vano tecnico)."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "G01",
+   "parte": "Interfaccia ricevente",
+   "materiale_scelta": "Al anodizzato",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 0,
+   "sistema_2_1_4": 3,
+   "stato": "Da integrare",
+   "nota": "Montata sulla piastra (nel render era sospesa 7–21 mm dietro le alette). Nodo: integrata in M06-N."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "G02",
+   "parte": "Pattino maschio sul supporto",
+   "materiale_scelta": "Al lavorato",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Da modellare",
+   "nota": "Non presente nel modello; le guide dei Nodi entravano nel traverso."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "G03",
+   "parte": "Fermo di sicurezza",
+   "materiale_scelta": "Al o inox con PVD/anodizzazione color rame",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Da progettare",
+   "nota": "Niente ottone o bronzo a contatto con Al."
+  },
+  {
+   "sezione": "meccanica",
+   "codice": "F01",
+   "parte": "Viti di fissaggio dei driver",
+   "materiale_scelta": "Inox A4 + isolanti",
+   "vela": 6,
+   "scafo": 6,
+   "nodo": 8,
+   "sistema_2_1_4": 50,
+   "stato": "Da ricalcolare",
+   "nota": "Dipendono dai disegni ufficiali dei driver."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E01",
+   "parte": "Coassiale 6,5\" 4 Ω",
+   "materiale_scelta": "SB Acoustics SB16PFCR25-4-COAX, trattamento marino su specifica",
+   "vela": 1,
+   "scafo": 0,
+   "nodo": 0,
+   "sistema_2_1_4": 2,
+   "stato": "Deciso",
+   "nota": "Scheda rev. 0: flangia Ø176, foro Ø146, prof. 88,3 mm, 0,95 kg. Woofer 40 W e tweeter 10 W su canali separati, con limitatore."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E02",
+   "parte": "Woofer 10\" marino",
+   "materiale_scelta": "JL Audio M10W5",
+   "vela": 0,
+   "scafo": 1,
+   "nodo": 0,
+   "sistema_2_1_4": 1,
+   "stato": "Deciso",
+   "nota": "Ø273, taglio 225, profondità 151; ~37 L netti, Qtc ≈ 0,69."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E03",
+   "parte": "Woofer 4\" Nd",
+   "materiale_scelta": "FaitalPRO 4FE32 (4 Ω)",
+   "vela": 0,
+   "scafo": 0,
+   "nodo": 1,
+   "sistema_2_1_4": 4,
+   "stato": "Deciso",
+   "nota": "Taglio 92, profondità 43, 0,27 kg; scheda 4 Ω ufficiale richiesta."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E03-T",
+   "parte": "Tweeter Nd 20–25 mm",
+   "materiale_scelta": "Da scegliere entro Ø56 / taglio 46 / prof. 35 / ≤ 80 g",
+   "vela": 0,
+   "scafo": 0,
+   "nodo": 1,
+   "sistema_2_1_4": 4,
+   "stato": "Da scegliere",
+   "nota": "Richiesta d'offerta pronta."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E04",
+   "parte": "Amplificazione classe D + DSP",
+   "materiale_scelta": "Vela 6S diretto; Scafo elevatore ~32 V; Nodo 2 canali 4S",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Da scegliere",
+   "nota": "Vela ~47 W/4 Ω; Scafo ~104 W/4 Ω; Nodo ~21 W + tweeter; mascheramento adattivo, abbassamento su segnali sonori."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E05",
+   "parte": "Radio",
+   "materiale_scelta": "SoC Bluetooth dual-mode (A2DP + LE Audio/Auracast)",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Deciso (protocollo)",
+   "nota": "Modulo già certificato RED; collegamento cifrato."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E06",
+   "parte": "Pacco batteria",
+   "materiale_scelta": "21700 4,5 Ah: Vela 6S1P, Scafo 2 × 6S1P, Nodo 4S1P",
+   "vela": 1,
+   "scafo": 2,
+   "nodo": 1,
+   "sistema_2_1_4": 8,
+   "stato": "Deciso",
+   "nota": "Ogni pacco < 100 Wh (97,2 / 64,8 Wh), UN 38.3, sostituibile a viti con connettore. Autonomia ≥ 10 h a 1/8 (gruppo 10,5 h)."
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E07",
+   "parte": "Carica, protezioni, cablaggio",
+   "materiale_scelta": "BMS, diodi ideali sullo Scafo, carica senza porte aperte",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Da scegliere",
+   "nota": ""
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E08",
+   "parte": "Connettori, comandi, tenuta",
+   "materiale_scelta": "Tasti a membrana o capacitivi",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Da scegliere",
+   "nota": ""
+  },
+  {
+   "sezione": "funzioni",
+   "codice": "E09",
+   "parte": "Controllo e software di gruppo",
+   "materiale_scelta": "Firmware DSP + app",
+   "vela": 1,
+   "scafo": 1,
+   "nodo": 1,
+   "sistema_2_1_4": 7,
+   "stato": "Da sviluppare",
+   "nota": "Preset Solo / Gruppo; nessuna registrazione dai microfoni, LED e interruttore fisico."
+  }
+ ],
+ "extra": [
+  [
+   "S01",
+   "Traverso per quattro satelliti",
+   1,
+   "Alluminio / struttura da calcolare",
+   "790 × 36 × 32 mm nel modello; è un pieno geometrico, non un profilato selezionato."
+  ],
+  [
+   "S02",
+   "Montanti del supporto",
+   2,
+   "Alluminio / struttura da calcolare",
+   "26 × 493 × 30 mm ciascuno nella scena; spessori, controventi e giunti da progettare."
+  ],
+  [
+   "S03",
+   "Basi del supporto",
+   2,
+   "Metallo + appoggi da dimensionare",
+   "160 × 18 × 255 mm ciascuna nella scena. Massa e stabilità non validate."
+  ],
+  [
+   "S04",
+   "Kit calibrazione condiviso",
+   1,
+   "Microfono, interfaccia e software; LiDAR opzionale",
+   "Attrezzatura di servizio del sistema, non un sensore già incluso in ogni diffusore."
+  ]
+ ],
+ "consumabili": [
+  [
+   "C01",
+   "Adesivo / resina e indurente",
+   "Sistema compatibile con legno e ciclo di laminazione; dosi da provini e superfici sviluppate."
+  ],
+  [
+   "C02",
+   "Protezione superfici e bordi",
+   "Primer, finitura e protezione UV definiti con fornitore del sistema."
+  ],
+  [
+   "C03",
+   "Tessuto di vetro, se adottato",
+   "Opzione da selezionare con spessore e resinatura; non è presente come strato distinto nel modello."
+  ],
+  [
+   "C04",
+   "Inserti, viteria restante e rondelle isolanti",
+   "Distinta da completare dopo disegno dei giunti. Le 42 viti dei driver non coprono l’intero sistema."
+  ],
+  [
+   "C05",
+   "Sigillanti, passacavi e distanziatori",
+   "Da associare a connessioni, materiali e manutenzione."
+  ],
+  [
+   "C06",
+   "Assorbente / smorzante interno",
+   "Tipo, posizione e quantità dipendono dalla progettazione acustica."
+  ],
+  [
+   "C07",
+   "Dime, sfrido e consumabili di officina",
+   "Una famiglia di dime per ogni formato. Il render non fornisce lo sviluppo delle pelli curve."
+  ]
+ ],
+ "decisioni": [
+  {
+   "id": "REQ-01",
+   "area": "Uso",
+   "requisito": "Ambiente d'impiego",
+   "criterio_valore": "A bordo: pozzetto e coperta, esposto a spruzzi di mare, pioggia, sole e lavaggio con acqua dolce",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-02",
+   "area": "Uso",
+   "requisito": "Nodo come diffusore autonomo",
+   "criterio_valore": "Ogni Nodo funziona da solo (batteria, amplificazione, radio, comandi, appoggio) e anche in coppia stereo tra Nodi",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-08",
+   "area": "Ambientale",
+   "requisito": "Temperature",
+   "criterio_valore": "Esercizio −10…+50 °C ambiente; stoccaggio −20…+70 °C (pozzetto al sole); carica 0…45 °C",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-12",
+   "area": "Meccanica",
+   "requisito": "Galleggiamento del Nodo",
+   "criterio_valore": "Ogni cassa galleggia in acqua dolce: massa ≤ 0,75 kg per litro di volume esterno stagno. Frontale verso l'alto NON richiesto: si accetta l'assetto stabile calcolato, purché il pannello comandi e la membrana ePTFE restino IPX7 e la cassa sia recuperabile (maniglia o occhiello fuori dall'acqua)",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-20",
+   "area": "Batteria",
+   "requisito": "Energia e trasporto",
+   "criterio_valore": "Ogni pacco ≤ 99 Wh (UN 38.3, IEC 62133-2). Vela 6S1P 21700 4,5 Ah (97,2 Wh); Scafo 2 pacchi uguali; Nodo 4S1P 21700 4,5 Ah (64,8 Wh)",
+   "stato": "Deciso"
+  },
+  {
+   "id": "REQ-22",
+   "area": "Batteria",
+   "requisito": "Sostituibilità (Reg. UE 2023/1542 art. 11)",
+   "criterio_valore": "Se la deroga per ambienti con spruzzi o immersione è applicabile: sostituzione a cura di professionisti indipendenti. Quindi niente colla sul pacco, connettore e ricambio disponibili",
+   "stato": "Deciso"
+  },
+  {
+   "id": "REQ-23",
+   "area": "Autonomia",
+   "requisito": "Autonomia del Nodo in modo autonomo",
+   "criterio_valore": "Autonomia ≥ 10 h per ogni cassa alla condizione normale IEC 62368-1 (1/8 della potenza massima, rumore rosa). L'autonomia del gruppo è quella della cassa che si scarica prima",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-30",
+   "area": "Radio",
+   "requisito": "Protocollo",
+   "criterio_valore": "Bluetooth dual-mode: A2DP verso il telefono + LE Audio/Auracast tra le casse; la cassa collegata al telefono fa da ponte (iPhone non trasmette Auracast nativamente). Collegamento cifrato; SoC dual-mode (i chip solo LE non fanno A2DP)",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-31",
+   "area": "Acustica",
+   "requisito": "Adattività al rumore",
+   "criterio_valore": "Mascheramento adattivo: microfono di riferimento alza la musica nelle bande coperte dal rumore. Niente cancellazione attiva: le casse sono portatili e a batteria, la cancellazione degli ordini motore è solo locale (~34 cm a 100 Hz) e richiede casse fisse e alimentazione di bordo",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-36",
+   "area": "Acustica",
+   "requisito": "Griglia a traversini",
+   "criterio_valore": "Griglia come nel render: cornice + traversini 2,5 × 3 mm a passo 10 mm (16 sul Vela). Area chiusa ≈ 23 % dell'apertura e ≈ 25 % del tweeter coassiale: rischio acustico accettato. Vela: cornice tonda Ø194 su sede propria nel frontale; Scafo e Nodo: cornice sul contorno del frontale (R50). Al anodizzato (obbligatorio sul Nodo, REQ-40), 316L ammesso su Vela e Scafo",
+   "stato": "Deciso"
+  },
+  {
+   "id": "REQ-38",
+   "area": "Prodotto",
+   "requisito": "Posizionamento",
+   "criterio_valore": "Lusso: driver alta fedeltà OEM con trattamento marino su specifica (membrana idrorepellente, sospensione in gomma, viteria e terminali trattati); riserva a basso rischio: driver marini di serie",
+   "stato": "Fissato"
+  },
+  {
+   "id": "REQ-41",
+   "area": "Acustica",
+   "requisito": "Coassiale del Vela",
+   "criterio_valore": "E01 SB Acoustics SB16PFCR25-4-COAX (scheda rev. 0: flangia Ø176, cestello Ø144,5, foro Ø146 da confermare, prof. 88,3, 0,95 kg; woofer 4 Ω 40 W, tweeter 4 Ω 10 W, terminali separati); amplificatore 6S a 2 canali, woofer limitato a ≤ 40 W; trattamento marino su specifica",
+   "stato": "Deciso"
+  },
+  {
+   "id": "REQ-43",
+   "area": "Elettrica",
+   "requisito": "Alimentazione dello Scafo",
+   "criterio_valore": "Due pacchi 6S1P 21700 4,5 Ah (97,2 Wh ciascuno, < 100 Wh) in parallelo con diodi ideali (niente correnti tra pacchi, ognuno estraibile e spedibile da solo); elevatore sincrono a ~32 V per E04: ~104 W su 4 Ω; autonomia 10,5 h a 1/8 con rendimento elevatore 93 %; ingresso di bordo 12/24 V (REQ-39)",
+   "stato": "Deciso"
+  },
+  {
+   "id": "REQ-40",
+   "area": "Massa",
+   "requisito": "Bilancio di massa del Nodo",
+   "criterio_valore": "Massa totale ≤ 3,13 kg con la carena attuale (4,17 L). Vincoli: driver E03 al neodimio ≤ 0,45 kg; griglia in alluminio; niente zavorra. Con il ridisegno C: 2,56 kg, 0,61 kg/L, margine 0,57 kg, frontale in alto (25°)",
+   "stato": "Deciso"
+  },
+  {
+   "id": "REQ-46",
+   "area": "Acustica",
+   "requisito": "Driver del Nodo",
+   "criterio_valore": "E03 = FaitalPRO 4FE32-4 (4 Ω, taglio 92, prof. 43, 0,27 kg) + tweeter al neodimio 20–25 mm (E03-T, inviluppo Ø56 / taglio 46 / prof. 35, ≤ 0,08 kg) sopra il woofer (interasse 92 mm); amplificatore 2 canali, incrocio e limitatore sotto 150 Hz nel DSP; trattamento idrorepellente del cono su specifica",
+   "stato": "Deciso"
+  }
+ ],
+ "rilievi_aperti_A": [
+  {
+   "id": "R02",
+   "rilievo": "Il Reg. (UE) 2023/1542 art. 11 si applica dal 18/02/2027. Gli orientamenti della Commissione ammettono che apparecchi per ambienti con spruzzi (IPX4), getti (IPX5/6) o immersione (IPX7), destinati a essere lavabili, abbiano batteria sostituibile solo da professionisti indipendenti. Con IP66/67 da bordo il caso è pertinente.",
+   "azione": "Documentare la deroga (uso marino, risciacquo con acqua dolce nel manuale); progettare comunque il pacco sostituibile da un tecnico: fissaggio a viti, connettore, ricambio a catalogo.",
+   "stato_B": "Aperto"
+  },
+  {
+   "id": "R10",
+   "rilievo": "Il Nodo deve sganciarsi dal supporto per l'uso autonomo, ma S01 non ha interfacce in distinta.",
+   "azione": "Aggiungere 4 interfacce su S01 (4 × G01 sul traverso se il G02 è sul Nodo) e verificare la tenuta dell'aggancio con urti e vibrazioni.",
+   "stato_B": "Aperto"
+  },
+  {
+   "id": "R20",
+   "rilievo": "Il Nodo ha 0 pattini, 0 appoggi e nessun punto di presa: sufficiente sul supporto, non da solo in coperta.",
+   "azione": "Aggiungere piedini antiscivolo e punto di aggancio per cordino o moschettone al Nodo (vedi Variazioni_distinta).",
+   "stato_B": "Aperto"
+  },
+  {
+   "id": "R37",
+   "rilievo": "L'adattività al rumore deve convivere con i segnali sonori: mai cancellazione a larga banda; rilevamento dei fischi e abbassamento automatico.",
+   "azione": "Inserire il rilevatore nel firmware fin dal primo prototipo; prove con segnali registrati.",
+   "stato_B": "Nuovo"
+  }
+ ],
+ "nodo_ridisegnato": {
+  "massa_kg": 2.56,
+  "kg_per_L": 0.614,
+  "margine_kg": 0.57
+ },
+ "revisione_precedente": "Distinta A - 28/09/2026 (ORIGIN-VELA-distinta.json)"
+}
